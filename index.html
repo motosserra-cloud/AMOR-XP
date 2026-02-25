@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMOR XP</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff4e50, #fc913a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 300px;
+}
+
+h1 {
+    color: #ff4e50;
+}
+
+input {
+    padding: 10px;
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background: #ff4e50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e63e40;
+}
+
+#mensagem {
+    display: none;
+    font-size: 18px;
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="login">
+    <h1>💖 AMOR XP 💖</h1>
+    <p>Digite a senha para entrar</p>
+    <input type="password" id="senha" placeholder="Digite a senha">
+    <button onclick="verificar()">Entrar</button>
+</div>
+
+<div class="container" id="mensagem">
+    <h1>💔 AMOR XP 💔</h1>
+    <p>
+        Ela não ama você...<br><br>
+        Betinha vai dormir,<br>
+        ela tá com outro agora 😔<br><br>
+        Infelizmente você vai ficar sozinho...
+    </p>
+</div>
+
+<script>
+function verificar() {
+    var senha = document.getElementById("senha").value;
+
+    if (senha === "BETINHA123") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("mensagem").style.display = "block";
+    } else {
+        alert("Senha incorreta!");
+    }
+}
+</script>
+
+</body>
+  </html>
